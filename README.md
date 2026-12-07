@@ -2,40 +2,9 @@
 
 # 유정인 · Full-Stack Developer
 
-React · React Native · Java · Spring Boot 기반으로 웹·앱 서비스의 **기획부터 개발, 운영까지** 경험한 2년차 풀스택 개발자입니다.
-초기 두 번째 개발자로 합류해 팀이 9명으로 성장하는 동안 프론트엔드, 백엔드, 서버 인프라를 함께 맡았습니다.
-
 </div>
 
 <br/>
-
-## 🚀 Projects
-
-### 🍒 [Date Planner](https://date-planner.us) · [`ai-planner`](https://github.com/jaylenyu/ai-planner)
-`2026.05 ~ 진행중` · 1인 풀스택
-자연어 입력으로 데이트 코스와 일정을 만들어 주는 AI 서비스. LLM 응답에만 의존하지 않고 Naver·Kakao 검색 API로 실제 방문 가능한 장소를 반영합니다.
-- OpenRouter 기반 입력 구조화 + Naver/Kakao Search API 병렬 호출·통합
-- JWT Refresh Token Rotation, Google/Naver/Kakao OAuth, Toss Payments 정기 구독 결제
-- GitHub Actions + GHCR CI/CD, AWS EC2·Docker·Nginx, Sentry·GA4·CloudWatch 모니터링
-
-### 🏥 WIM CRM · 고객관리 시스템 `2024.02 ~ 2025.09`
-유입·상담·결제·Inbody/CGM 데이터를 통합 관리하는 백오피스
-- 비효율 조회 쿼리 개선: 요청 20회 → 1회, 응답시간 약 50% 감소
-- Next.js Docker 이미지 2.22GB → 230MB (약 90% 감소), 이미지 캐시로 빌드 65.2s → 16.1s
-- 성격 성향 검사(WIMI) 자체 개발로 월 130만원 상당의 외부 검사 비용 절감
-
-### 📱 WIM APP · 고객용 헬스케어 앱 `2025.06 ~ 2025.09`
-식단·수면·체중·운동·CGM 데이터를 관리하는 React Native 앱
-- Redis TTL 기반 OTP 인증, JWT Access/Refresh 재발급
-- 건강데이터 조회 쿼리 최적화 1208ms → 812ms, S3 다중 이미지 업로드 5.3s → 2.8s
-
-### 🌐 브랜드 공식 홈페이지 (AMRED · XY · WIM) `2023.12 ~ 2025.09`
-- AMRED Lighthouse 68 → 100점, GA4·UTM 기반 최적화로 월간 방문자 70% 증가
-- URL 기반 다국어 지원, 마케터가 직접 운영하는 CMS 개발
-
-<br/>
-
-<div align="center">
 
 <h3>⚙️ Tech Stack ⚙️</h3>
 
