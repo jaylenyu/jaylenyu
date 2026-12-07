@@ -1,11 +1,4 @@
 <div align="center">
-
-# 유정인 · Full-Stack Developer
-
-</div>
-
-<br/>
-
 <h3>⚙️ Tech Stack ⚙️</h3>
 
 <br/>
@@ -90,5 +83,6 @@
     </div>
 
   <br/>
+</div>
     <br/>    <br/>
   </div>
